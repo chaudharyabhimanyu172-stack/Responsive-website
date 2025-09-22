@@ -1,0 +1,298 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy', sans-serif;
+}
+
+html {
+    font-size: 16px; /* base for rem units */
+}
+
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.main {
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+
+/* ================= NAV ================= */
+.nav {
+    height: 100px;
+    width: 100%;
+    border-bottom: 2px solid #dadada;
+    background-color: rgb(189, 53, 189);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem; /* replaced 4vw */
+}
+
+.nav-part2 {
+    display: flex;
+    align-items: center;
+    gap: 2rem; /* replaced 3vw */
+}
+
+.nav h2 {
+    font-size: clamp(1.5rem, 2.2vw, 3rem);
+    font-weight: 700;
+    margin-right: auto; /* replaced 30vw hack */
+}
+
+.nav h4 {
+    font-size: clamp(0.9rem, 1.2vw, 1.3rem);
+}
+
+.nav button {
+    font-size: clamp(0.8rem, 1vw, 1.1rem);
+    padding: 0.5rem 1rem; /* replaced vw */
+    background-color: black;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.nav i {
+    font-weight: 800;
+    font-size: 1.2rem;
+    display: none;
+}
+
+/* ================= CONTENT ================= */
+.content {
+    height: calc(100% - 100px);
+    width: 100%;
+    display: flex;
+    position: relative;
+}
+
+.left {
+    height: 100%;
+    width: 55%;
+    padding: 3rem 2rem; /* replaced vw */
+}
+
+.left h1 {
+    font-size: clamp(2rem, 4vw, 3rem); /* zoom-friendly */
+    line-height: 1.2;
+}
+
+.left h1 span {
+    color: rgb(189, 53, 189);
+}
+
+.left p {
+    font-size: clamp(1rem, 1.5vw, 1.25rem);
+    font-weight: 600;
+    color: #666;
+    width: 80%;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+button {
+    font-size: clamp(0.9rem, 1vw, 1.1rem);
+    padding: 0.8rem 1.5rem;
+    background-color: #C01ABC;
+    color: #fff;
+    border: none;
+    border-radius: 100px;
+    font-weight: 700;
+}
+button:hover {
+    color: aqua;
+    transition: all 0.3s ease-in-out;
+    background-color: #3C176A;
+}
+
+/* RIGHT IMAGE */
+.right {
+    height: 100%;
+    width: 45%;
+}
+
+.right img {
+    width: 100%;
+    max-width: 100%;
+    height: auto; /* zoom friendly */
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background-color: #E5A7FA;
+  color: black;
+  padding: 2rem;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.footer-logo p {
+    margin-top: 1rem;
+}
+.footer-logo h2 {
+    font-size: 1.5rem;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: black;
+}
+.footer-links h2 {
+    font-size: 1.5rem;
+}
+.footer-links ul {
+    list-style: none;
+    text-align: center;
+    margin-top: 1rem;
+}
+.footer-social h2 {
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.social-icons a {
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    margin-left: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  border-top: 1px solid #210707;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.footer-bottom p {
+    margin-top: 1rem;
+}
+
+.footer-bottom h5 {
+    margin-top: 0.5rem;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 600px) {
+    .nav {
+        padding: 0 1.5rem;
+        height: 60px;
+    }
+
+    .nav h2 {
+        font-size: 1.5rem;
+    }
+
+    .nav h4 {
+        font-size: 1rem;
+        display: none;
+    }
+
+    .nav button {
+        display: none;
+    }
+
+    .nav i {
+        display: block;
+        font-size: 1.5rem;
+    }
+
+    .content {
+        height: calc(100% - 60px);
+        flex-direction: column;
+    }
+
+    .left {
+        width: 100%;
+        height: auto;
+        padding: 2rem;
+    }
+
+    .right {
+        width: 100%;
+        height: auto;
+    }
+
+    .right img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .left h1 {
+        font-size: clamp(1.5rem, 6vw, 2.5rem);
+        line-height: 1.4;
+    }
+
+    .left p {
+        font-size: 1rem;
+        width: 90%;
+        margin-top: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .content button {
+        padding: 0.8rem 2rem;
+        border-radius: 100px;
+        font-size: 1rem;
+        font-weight: 600;
+    }
+
+    .footer {
+        margin-top: 2rem;
+    }
+
+    .footer-logo h2 {
+        text-align: center;
+    }
+
+    .footer-logo p {
+        font-size: 0.9rem;
+        text-align: center;
+        font-weight: 100;
+        margin-top: 0.5rem;
+    }
+
+    .footer-links h2 {
+        margin-top: 1.5rem;
+        text-align: center;
+    }
+
+    .footer-links a {
+        font-weight: 100;
+    }
+
+    .footer-content {
+        display: block;
+    }
+
+    .footer-bottom {
+        font-size: 0.9rem;
+    }
+
+    .footer-social h3 {
+        margin-top: 1.5rem;
+        text-align: center;
+    }
+
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        margin-top: 0.5rem;
+    }
+}
